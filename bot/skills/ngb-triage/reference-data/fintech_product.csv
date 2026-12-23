@@ -1,0 +1,11 @@
+Id,Name,ST_ProductCode__c,ProductCode
+01t1P000001uBQ6QAM,Profitstars ACH Return Fee,ST_Product_5,631
+01t1P000001uBQBQA2,Profitstars Unauthorized ACH Return Fee,ST_Product_6,632
+01t1P000001uBQGQA2,Profitstars Mobile Check Capture Transaction Fee,ST_Product_9,635
+01t1P000001uBQQQA2,Profitstars Mobile Check Capture Adjustment Fee,ST_Product_7,633
+01t1P000001uBQVQA2,Profitstars Mobile Check Capture Return Fee,ST_Product_8,634
+01t1P000001uBQaQAM,Profitstars Service Fee,ST_Product_3,637
+01t1P000001uBQfQAM,Profitstars ACH Authorization Review Request,ST_Product_10,636
+01t1P000001uBQkQAM,Profitstars ACH Transaction Fee,ST_Product_4,630
+01t1P000001uBSCQAM,Membership Renewal Protection Updated Cards Fee,ST_Product_2,641
+01t1P000001uBSvQAM,Membership Renewal Protection Service Fee,ST_Product_1,640
